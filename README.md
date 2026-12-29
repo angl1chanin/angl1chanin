@@ -1,11 +1,8 @@
 #### Hi there 👋
-##### I'm Yury
 
-Information security student, interesting in web developing and web applications security
+Web developing and web applications security
 
--   🏡 From Russia
--   📚 Currently learning [![Go](https://img.shields.io/badge/Go-%23000.svg?&logo=go&logoColor=blue&logoSize=auto)](#)
--   📫 Reach me **yanglichanin@gmail.com**
+-   📚 Currently learning nothing
 
 ## Programming languages:
 
